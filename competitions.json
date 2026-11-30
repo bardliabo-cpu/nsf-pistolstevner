@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-11-29T14:11:00.987Z",
+  "generatedAt": "2026-11-30T16:52:30.707Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,14 +10,14 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 385,
+  "count": 388,
   "statistics": {
     "Oslo": {
       "count": 203,
       "pages": 2
     },
     "Akershus": {
-      "count": 182,
+      "count": 185,
       "pages": 1
     },
     "apiRequests": 3
@@ -6756,6 +6756,24 @@
       "hasResult": false
     },
     {
+      "id": "fda9ae5c-3724-436c-7b48-08df449c1224",
+      "title": "BPK Vinterserien R3",
+      "startDate": "2027-01-19T17:00:00",
+      "endDate": "2027-01-19T17:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "33a78356-c5dd-4118-2a7a-08d87f0dba3b",
+      "facilityName": "Løvenskiold Pistolbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
       "id": "6de2b0b9-c7db-46e1-ca31-08dedc5d2680",
       "title": "OPK Vinterserien runde 3",
       "startDate": "2027-01-22T16:00:00",
@@ -6828,6 +6846,24 @@
       "hasResult": false
     },
     {
+      "id": "4773b37e-50f8-4e57-7b49-08df449c1224",
+      "title": "BPK Vinterserien R4",
+      "startDate": "2027-02-16T17:00:00",
+      "endDate": "2027-02-16T17:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "33a78356-c5dd-4118-2a7a-08d87f0dba3b",
+      "facilityName": "Løvenskiold Pistolbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
       "id": "ecd0b011-5102-4525-41a7-08df380c8fb2",
       "title": "Lapua Ungdomscup #4 - BPK",
       "startDate": "2027-02-19T16:15:00",
@@ -6878,6 +6914,24 @@
       "applicationType": 2,
       "registrationStartDate": "2027-02-01T11:00:00",
       "registrationEndDate": "2027-03-05T11:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "198600c6-0aaa-4627-7b4a-08df449c1224",
+      "title": "BPK Vinterserien R5",
+      "startDate": "2027-03-16T17:00:00",
+      "endDate": "2027-03-16T17:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "33a78356-c5dd-4118-2a7a-08d87f0dba3b",
+      "facilityName": "Løvenskiold Pistolbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
       "hasPendingChangeRequests": false,
       "hasResult": false
     },

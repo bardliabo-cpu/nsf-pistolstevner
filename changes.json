@@ -1,28 +1,29 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-11-29T14:11:00.987Z",
+  "generatedAt": "2026-11-30T16:52:30.707Z",
   "baselineCreated": false,
-  "count": 2,
+  "count": 3,
   "changes": [
     {
       "event": "nytt_stevne",
-      "id": "bf5d07a8-641c-4d0a-c320-08de25f439cc",
-      "title": "luft inne",
-      "startDate": "2026-11-29T10:00:00",
-      "organizationName": "Eidsvoll Sportsskyttere"
+      "id": "fda9ae5c-3724-436c-7b48-08df449c1224",
+      "title": "BPK Vinterserien R3",
+      "startDate": "2027-01-19T17:00:00",
+      "organizationName": "Bærum Pistolklubb"
     },
     {
-      "event": "endret",
-      "id": "e59b8a58-0436-4490-fbd0-08df1cc594a2",
-      "title": "10m Åpent med KM Akershus/Oslo pistol/rifle",
-      "startDate": "2026-12-30T15:00:00",
-      "organizationName": "Kisen Sportsskytterklubb",
-      "fields": {
-        "competitionTypeName": {
-          "before": "Åpent stevne",
-          "after": "Åpent stevne m/KM"
-        }
-      }
+      "event": "nytt_stevne",
+      "id": "4773b37e-50f8-4e57-7b49-08df449c1224",
+      "title": "BPK Vinterserien R4",
+      "startDate": "2027-02-16T17:00:00",
+      "organizationName": "Bærum Pistolklubb"
+    },
+    {
+      "event": "nytt_stevne",
+      "id": "198600c6-0aaa-4627-7b4a-08df449c1224",
+      "title": "BPK Vinterserien R5",
+      "startDate": "2027-03-16T17:00:00",
+      "organizationName": "Bærum Pistolklubb"
     }
   ]
 }
