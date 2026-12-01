@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-11-30T16:52:30.707Z",
+  "generatedAt": "2026-12-01T23:46:42.741Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,14 +10,14 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 388,
+  "count": 390,
   "statistics": {
     "Oslo": {
-      "count": 203,
+      "count": 204,
       "pages": 2
     },
     "Akershus": {
-      "count": 185,
+      "count": 186,
       "pages": 1
     },
     "apiRequests": 3
@@ -6198,6 +6198,24 @@
       "hasResult": false
     },
     {
+      "id": "a828f03e-8fcf-4a8a-7b93-08df449c1224",
+      "title": "Luft 60/40 kl. 1200",
+      "startDate": "2026-12-05T11:00:00",
+      "endDate": "2026-12-05T11:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "b324fe73-42ef-4393-2a7b-08d87f0dba3b",
+      "facilityName": "Kolsås Luftbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
       "id": "32d5f89f-5945-43c0-9290-08df2ea00c3b",
       "title": "OPK Luft 60/40",
       "startDate": "2026-12-06T11:00:00",
@@ -6212,6 +6230,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-10-28T20:00:00",
       "registrationEndDate": "2026-12-06T10:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "50c522cb-bfd8-48e5-7b92-08df449c1224",
+      "title": "OKTS Hurtig FSPSR",
+      "startDate": "2026-12-07T15:30:00",
+      "endDate": "2026-12-07T15:30:00",
+      "organizationId": "5562cde0-eb75-4da5-43d6-08d87a883fce",
+      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "979683da-9382-4fa1-78c3-08d904e2669b",
+      "facilityName": "Ekeberg Skytebane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-12-01T10:00:00",
+      "registrationEndDate": "2026-12-06T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6463,7 +6499,7 @@
       "status": 1,
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
-      "registrationEndDate": "2026-11-27T20:00:00",
+      "registrationEndDate": "2026-12-27T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6481,7 +6517,7 @@
       "status": 1,
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
-      "registrationEndDate": "2026-11-27T20:00:00",
+      "registrationEndDate": "2026-12-27T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6499,7 +6535,7 @@
       "status": 1,
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
-      "registrationEndDate": "2026-11-27T20:00:00",
+      "registrationEndDate": "2026-12-27T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6517,7 +6553,7 @@
       "status": 1,
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
-      "registrationEndDate": "2026-11-27T20:00:00",
+      "registrationEndDate": "2026-12-27T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
