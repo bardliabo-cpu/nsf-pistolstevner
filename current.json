@@ -1,9 +1,9 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-03T04:54:06.336Z",
-  "windowStart": "2026-12-03",
-  "windowEnd": "2026-12-17",
-  "count": 10,
+  "generatedAt": "2026-12-04T05:53:18.828Z",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-18",
+  "count": 12,
   "competitions": [
     {
       "id": "a828f03e-8fcf-4a8a-7b93-08df449c1224",
@@ -182,6 +182,42 @@
       "applicationType": 2,
       "registrationStartDate": "2026-11-17T23:10:00",
       "registrationEndDate": "2026-12-15T19:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "5057e308-1022-4f1b-9296-08df2ea00c3b",
+      "title": "OPK Standard",
+      "startDate": "2026-12-18T16:00:00",
+      "endDate": "2026-12-18T16:00:00",
+      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
+      "organizationName": "Oslo Pistolklubb",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "c8a61bf8-60ec-46dd-8404-08daf16c934e",
+      "facilityName": "Løvenskioldbanen -- Pistol #3",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-10-28T20:00:00",
+      "registrationEndDate": "2026-12-18T15:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "bcbba9ea-5a51-4926-9297-08df2ea00c3b",
+      "title": "OPK Hurtig F/G",
+      "startDate": "2026-12-18T17:00:00",
+      "endDate": "2026-12-18T17:00:00",
+      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
+      "organizationName": "Oslo Pistolklubb",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "c8a61bf8-60ec-46dd-8404-08daf16c934e",
+      "facilityName": "Løvenskioldbanen -- Pistol #3",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-10-28T20:00:00",
+      "registrationEndDate": "2026-12-18T16:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     }
