@@ -1,8 +1,8 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-04T05:53:18.828Z",
-  "windowStart": "2026-12-04",
-  "windowEnd": "2026-12-18",
+  "generatedAt": "2026-12-05T14:16:42.957Z",
+  "windowStart": "2026-12-05",
+  "windowEnd": "2026-12-19",
   "count": 12,
   "competitions": [
     {
@@ -21,7 +21,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "32d5f89f-5945-43c0-9290-08df2ea00c3b",
