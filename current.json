@@ -1,28 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-05T14:16:42.957Z",
-  "windowStart": "2026-12-05",
-  "windowEnd": "2026-12-19",
+  "generatedAt": "2026-12-06T14:21:01.259Z",
+  "windowStart": "2026-12-06",
+  "windowEnd": "2026-12-20",
   "count": 12,
   "competitions": [
-    {
-      "id": "a828f03e-8fcf-4a8a-7b93-08df449c1224",
-      "title": "Luft 60/40 kl. 1200",
-      "startDate": "2026-12-05T11:00:00",
-      "endDate": "2026-12-05T11:00:00",
-      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
-      "organizationName": "Bærum Pistolklubb",
-      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
-      "facilityId": "b324fe73-42ef-4393-2a7b-08d87f0dba3b",
-      "facilityName": "Kolsås Luftbane",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 0,
-      "registrationStartDate": null,
-      "registrationEndDate": null,
-      "hasPendingChangeRequests": false,
-      "hasResult": true
-    },
     {
       "id": "32d5f89f-5945-43c0-9290-08df2ea00c3b",
       "title": "OPK Luft 60/40",
@@ -218,6 +200,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-10-28T20:00:00",
       "registrationEndDate": "2026-12-18T16:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "68530e40-62cb-4932-9298-08df2ea00c3b",
+      "title": "OPK Luft 60/40",
+      "startDate": "2026-12-20T11:00:00",
+      "endDate": "2026-12-20T11:00:00",
+      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
+      "organizationName": "Oslo Pistolklubb",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "ba027343-7262-46b0-3416-08df18990731",
+      "facilityName": "Miniatyrbanen 25/10m",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-11-11T20:00:00",
+      "registrationEndDate": "2026-12-20T10:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     }
