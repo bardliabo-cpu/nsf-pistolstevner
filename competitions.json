@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-06T14:21:01.259Z",
+  "generatedAt": "2026-12-07T16:54:47.625Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,10 +10,10 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 390,
+  "count": 391,
   "statistics": {
     "Oslo": {
-      "count": 204,
+      "count": 205,
       "pages": 2
     },
     "Akershus": {
@@ -5691,7 +5691,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "c96940b9-e80b-4d4d-4176-08df380c8fb2",
@@ -5709,7 +5709,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "9e19c88f-2761-4572-825b-08df358e8478",
@@ -6231,7 +6231,7 @@
       "registrationStartDate": "2026-10-28T20:00:00",
       "registrationEndDate": "2026-12-06T10:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "50c522cb-bfd8-48e5-7b92-08df449c1224",
@@ -6338,6 +6338,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "6c17ba28-7c1c-48d1-ab46-08df51151930",
+      "title": "OKTS Fripistol B",
+      "startDate": "2026-12-14T15:00:00",
+      "endDate": "2026-12-14T15:00:00",
+      "organizationId": "5562cde0-eb75-4da5-43d6-08d87a883fce",
+      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "12aa7d4c-6c63-4802-78bf-08d904e2669b",
+      "facilityName": "Ekeberg Skytebane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-12-07T06:00:00",
+      "registrationEndDate": "2026-12-13T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
