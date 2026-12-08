@@ -1,15 +1,15 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-07T16:54:47.625Z",
+  "generatedAt": "2026-12-08T16:37:17.097Z",
   "baselineCreated": false,
   "count": 1,
   "changes": [
     {
       "event": "nytt_stevne",
-      "id": "6c17ba28-7c1c-48d1-ab46-08df51151930",
-      "title": "OKTS Fripistol B",
-      "startDate": "2026-12-14T15:00:00",
-      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag"
+      "id": "0b1b42f2-4d69-48fd-ab47-08df51151930",
+      "title": "Tor Amundsen ",
+      "startDate": "2027-05-08T06:30:00",
+      "organizationName": "Enebakk Pistol Klubb"
     }
   ]
 }
