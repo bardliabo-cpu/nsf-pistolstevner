@@ -1,15 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-08T16:37:17.097Z",
+  "generatedAt": "2026-12-09T18:53:36.497Z",
   "baselineCreated": false,
-  "count": 1,
-  "changes": [
-    {
-      "event": "nytt_stevne",
-      "id": "0b1b42f2-4d69-48fd-ab47-08df51151930",
-      "title": "Tor Amundsen ",
-      "startDate": "2027-05-08T06:30:00",
-      "organizationName": "Enebakk Pistol Klubb"
-    }
-  ]
+  "count": 0,
+  "changes": []
 }
