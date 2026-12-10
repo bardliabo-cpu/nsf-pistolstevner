@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-09T18:53:36.497Z",
+  "generatedAt": "2026-12-10T20:48:20.227Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -6751,7 +6751,7 @@
       "status": 1,
       "applicationType": 2,
       "registrationStartDate": "2026-10-13T07:00:00",
-      "registrationEndDate": "2026-12-10T21:00:00",
+      "registrationEndDate": "2026-12-12T21:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6769,7 +6769,7 @@
       "status": 1,
       "applicationType": 1,
       "registrationStartDate": "2026-10-11T11:00:00",
-      "registrationEndDate": "2026-12-10T21:00:00",
+      "registrationEndDate": "2026-12-12T21:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6787,7 +6787,7 @@
       "status": 1,
       "applicationType": 1,
       "registrationStartDate": "2026-10-08T07:00:00",
-      "registrationEndDate": "2026-12-10T21:00:00",
+      "registrationEndDate": "2026-12-12T21:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
