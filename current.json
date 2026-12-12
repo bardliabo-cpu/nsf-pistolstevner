@@ -1,28 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-11T21:54:50.333Z",
-  "windowStart": "2026-12-11",
-  "windowEnd": "2026-12-25",
-  "count": 11,
+  "generatedAt": "2026-12-12T02:33:09.951Z",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-26",
+  "count": 10,
   "competitions": [
-    {
-      "id": "19947175-9d81-4287-9e14-08df4087cc06",
-      "title": "OPK Standard",
-      "startDate": "2026-12-11T15:30:00",
-      "endDate": "2026-12-11T15:30:00",
-      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
-      "organizationName": "Oslo Pistolklubb",
-      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
-      "facilityId": "e05744ef-c2c3-4013-78c4-08d904e2669b",
-      "facilityName": "Ekeberg Skytebane",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 2,
-      "registrationStartDate": "2026-11-12T07:00:00",
-      "registrationEndDate": "2026-12-10T11:00:00",
-      "hasPendingChangeRequests": false,
-      "hasResult": true
-    },
     {
       "id": "08c39e38-678a-4b88-9291-08df2ea00c3b",
       "title": "OPK Hurtig på papp #1",
