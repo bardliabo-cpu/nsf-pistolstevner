@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-12T02:33:09.951Z",
+  "generatedAt": "2026-12-12T20:40:54.678Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,10 +10,10 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 392,
+  "count": 394,
   "statistics": {
     "Oslo": {
-      "count": 205,
+      "count": 207,
       "pages": 2
     },
     "Akershus": {
@@ -6285,7 +6285,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "32df3c41-a623-497b-9293-08df2ea00c3b",
@@ -6303,7 +6303,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "82560500-0e5b-4b91-9292-08df2ea00c3b",
@@ -6321,7 +6321,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "3df6ed56-3332-48de-9294-08df2ea00c3b",
@@ -6339,7 +6339,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "6c17ba28-7c1c-48d1-ab46-08df51151930",
@@ -6572,6 +6572,42 @@
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-27T20:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "2c4ead35-1c81-471f-b339-08df5849a958",
+      "title": "OPK Finpistol",
+      "startDate": "2026-12-29T12:00:00",
+      "endDate": "2026-12-29T12:00:00",
+      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
+      "organizationName": "Oslo Pistolklubb",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "e05744ef-c2c3-4013-78c4-08d904e2669b",
+      "facilityName": "Ekeberg Skytebane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-11-26T07:00:00",
+      "registrationEndDate": "2026-12-28T11:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "c2a98d80-f116-4eeb-b33a-08df5849a958",
+      "title": "OPK Hurtigfin",
+      "startDate": "2026-12-29T13:00:00",
+      "endDate": "2026-12-29T13:00:00",
+      "organizationId": "3c9684d9-2977-461f-43d7-08d87a883fce",
+      "organizationName": "Oslo Pistolklubb",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "e05744ef-c2c3-4013-78c4-08d904e2669b",
+      "facilityName": "Ekeberg Skytebane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-11-26T07:00:00",
+      "registrationEndDate": "2026-12-28T11:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },

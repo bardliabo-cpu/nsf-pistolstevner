@@ -1,6 +1,6 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-12T02:33:09.951Z",
+  "generatedAt": "2026-12-12T20:40:54.678Z",
   "windowStart": "2026-12-12",
   "windowEnd": "2026-12-26",
   "count": 10,
@@ -21,7 +21,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "32df3c41-a623-497b-9293-08df2ea00c3b",
@@ -39,7 +39,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "82560500-0e5b-4b91-9292-08df2ea00c3b",
@@ -57,7 +57,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "3df6ed56-3332-48de-9294-08df2ea00c3b",
@@ -75,7 +75,7 @@
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-12T08:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "6c17ba28-7c1c-48d1-ab46-08df51151930",
