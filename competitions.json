@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-14T22:26:10.600Z",
+  "generatedAt": "2026-12-16T01:05:18.202Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,10 +10,10 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 396,
+  "count": 397,
   "statistics": {
     "Oslo": {
-      "count": 207,
+      "count": 208,
       "pages": 2
     },
     "Akershus": {
@@ -6375,7 +6375,7 @@
       "registrationStartDate": "2026-10-28T20:00:00",
       "registrationEndDate": "2026-12-15T16:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "c468640c-8b8e-4711-7a24-08df449c1224",
@@ -6446,6 +6446,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-11-11T20:00:00",
       "registrationEndDate": "2026-12-20T10:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "8b43de58-11f5-4575-b35b-08df5849a958",
+      "title": "OKTS Finpistol",
+      "startDate": "2026-12-21T14:30:00",
+      "endDate": "2026-12-21T14:30:00",
+      "organizationId": "5562cde0-eb75-4da5-43d6-08d87a883fce",
+      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag",
+      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
+      "facilityId": "979683da-9382-4fa1-78c3-08d904e2669b",
+      "facilityName": "Ekeberg Skytebane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 2,
+      "registrationStartDate": "2026-12-15T07:00:00",
+      "registrationEndDate": "2026-12-20T20:00:00",
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
@@ -6613,7 +6631,7 @@
     },
     {
       "id": "e4c4d397-7d6d-4d6f-b353-08df5849a958",
-      "title": "10m Romjul",
+      "title": "xxxxx",
       "startDate": "2026-12-30T13:00:00",
       "endDate": "2026-12-30T13:00:00",
       "organizationId": "17a1cb61-e800-483c-43c7-08d87a883fce",
@@ -6622,7 +6640,7 @@
       "facilityId": "e4d458a2-7372-4641-91a4-08d87c38603e",
       "facilityName": "Alfhallen",
       "competitionTypeName": "Åpent stevne",
-      "status": 1,
+      "status": 3,
       "applicationType": 2,
       "registrationStartDate": "2026-12-01T23:10:00",
       "registrationEndDate": "2026-12-29T19:00:00",
@@ -6667,7 +6685,7 @@
     },
     {
       "id": "1cc54f7f-dc40-4b66-b352-08df5849a958",
-      "title": "SE 10m ROMJUL!!!!!!",
+      "title": "xxxxxxxxxxxx",
       "startDate": "2026-12-30T15:20:00",
       "endDate": "2026-12-30T15:20:00",
       "organizationId": "17a1cb61-e800-483c-43c7-08d87a883fce",
