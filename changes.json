@@ -1,45 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-16T01:05:18.202Z",
+  "generatedAt": "2026-12-16T15:56:18.721Z",
   "baselineCreated": false,
-  "count": 3,
-  "changes": [
-    {
-      "event": "nytt_stevne",
-      "id": "8b43de58-11f5-4575-b35b-08df5849a958",
-      "title": "OKTS Finpistol",
-      "startDate": "2026-12-21T14:30:00",
-      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag"
-    },
-    {
-      "event": "avlyst",
-      "id": "e4c4d397-7d6d-4d6f-b353-08df5849a958",
-      "title": "xxxxx",
-      "startDate": "2026-12-30T13:00:00",
-      "organizationName": "Kisen Sportsskytterklubb",
-      "fields": {
-        "title": {
-          "before": "10m Romjul",
-          "after": "xxxxx"
-        },
-        "status": {
-          "before": 1,
-          "after": 3
-        }
-      }
-    },
-    {
-      "event": "endret",
-      "id": "1cc54f7f-dc40-4b66-b352-08df5849a958",
-      "title": "xxxxxxxxxxxx",
-      "startDate": "2026-12-30T15:20:00",
-      "organizationName": "Kisen Sportsskytterklubb",
-      "fields": {
-        "title": {
-          "before": "SE 10m ROMJUL!!!!!!",
-          "after": "xxxxxxxxxxxx"
-        }
-      }
-    }
-  ]
+  "count": 0,
+  "changes": []
 }
