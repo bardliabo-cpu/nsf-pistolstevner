@@ -1,28 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-16T15:56:18.721Z",
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-30",
-  "count": 19,
+  "generatedAt": "2026-12-17T11:38:19.316Z",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-31",
+  "count": 18,
   "competitions": [
-    {
-      "id": "c468640c-8b8e-4711-7a24-08df449c1224",
-      "title": "10 m",
-      "startDate": "2026-12-16T15:20:00",
-      "endDate": "2026-12-16T15:20:00",
-      "organizationId": "17a1cb61-e800-483c-43c7-08d87a883fce",
-      "organizationName": "Kisen Sportsskytterklubb",
-      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
-      "facilityId": "e4d458a2-7372-4641-91a4-08d87c38603e",
-      "facilityName": "Alfhallen",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 2,
-      "registrationStartDate": "2026-11-17T23:10:00",
-      "registrationEndDate": "2026-12-15T19:00:00",
-      "hasPendingChangeRequests": false,
-      "hasResult": false
-    },
     {
       "id": "5057e308-1022-4f1b-9296-08df2ea00c3b",
       "title": "OPK Standard",
