@@ -1,7 +1,15 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-18T11:14:30.567Z",
+  "generatedAt": "2026-12-19T10:42:59.109Z",
   "baselineCreated": false,
-  "count": 0,
-  "changes": []
+  "count": 1,
+  "changes": [
+    {
+      "event": "nytt_stevne",
+      "id": "b6ef5571-c911-4b0e-c30d-08de25f439cc",
+      "title": "Julecup",
+      "startDate": "2026-12-19T09:00:00",
+      "organizationName": "Eidsvoll Sportsskyttere"
+    }
+  ]
 }
