@@ -1,28 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-19T10:42:59.109Z",
-  "windowStart": "2026-12-19",
-  "windowEnd": "2027-01-02",
-  "count": 21,
+  "generatedAt": "2026-12-20T10:46:19.402Z",
+  "windowStart": "2026-12-20",
+  "windowEnd": "2027-01-03",
+  "count": 20,
   "competitions": [
-    {
-      "id": "b6ef5571-c911-4b0e-c30d-08de25f439cc",
-      "title": "Julecup",
-      "startDate": "2026-12-19T09:00:00",
-      "endDate": "2026-12-19T09:00:00",
-      "organizationId": "4df68d65-a287-447a-43cb-08d87a883fce",
-      "organizationName": "Eidsvoll Sportsskyttere",
-      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
-      "facilityId": "dad42a15-5036-4a6e-954f-08dbffae3ddb",
-      "facilityName": "Vidtjennet",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 0,
-      "registrationStartDate": null,
-      "registrationEndDate": null,
-      "hasPendingChangeRequests": false,
-      "hasResult": false
-    },
     {
       "id": "68530e40-62cb-4932-9298-08df2ea00c3b",
       "title": "OPK Luft 60/40",
