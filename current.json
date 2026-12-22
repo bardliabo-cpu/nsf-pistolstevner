@@ -1,28 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-21T12:54:29.478Z",
-  "windowStart": "2026-12-21",
-  "windowEnd": "2027-01-04",
-  "count": 20,
+  "generatedAt": "2026-12-22T12:37:33.062Z",
+  "windowStart": "2026-12-22",
+  "windowEnd": "2027-01-05",
+  "count": 19,
   "competitions": [
-    {
-      "id": "8b43de58-11f5-4575-b35b-08df5849a958",
-      "title": "OKTS Finpistol",
-      "startDate": "2026-12-21T14:30:00",
-      "endDate": "2026-12-21T14:30:00",
-      "organizationId": "5562cde0-eb75-4da5-43d6-08d87a883fce",
-      "organizationName": "Oslo Kommunale Tjenestemenns Skytterlag",
-      "regionOrganizationId": "52f2d358-1d50-4d41-c2ba-08d859126e0a",
-      "facilityId": "979683da-9382-4fa1-78c3-08d904e2669b",
-      "facilityName": "Ekeberg Skytebane",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 2,
-      "registrationStartDate": "2026-12-15T07:00:00",
-      "registrationEndDate": "2026-12-20T20:00:00",
-      "hasPendingChangeRequests": false,
-      "hasResult": false
-    },
     {
       "id": "f421eab3-3cbd-42d2-501d-08df10c0d236",
       "title": "Romjulsluft",
