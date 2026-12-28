@@ -1,21 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-27T11:44:50.614Z",
+  "generatedAt": "2026-12-28T14:09:20.446Z",
   "baselineCreated": false,
-  "count": 1,
-  "changes": [
-    {
-      "event": "endret",
-      "id": "08aa90c4-10d3-45fd-fc13-08df1cc594a2",
-      "title": "Kisen Open 2027 - Luftsprint",
-      "startDate": "2027-01-15T17:00:00",
-      "organizationName": "Kisen Sportsskytterklubb",
-      "fields": {
-        "registrationEndDate": {
-          "before": "2026-12-15T21:00:00",
-          "after": "2027-01-10T21:00:00"
-        }
-      }
-    }
-  ]
+  "count": 0,
+  "changes": []
 }

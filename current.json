@@ -1,46 +1,10 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-27T11:44:50.614Z",
-  "windowStart": "2026-12-27",
-  "windowEnd": "2027-01-10",
-  "count": 20,
+  "generatedAt": "2026-12-28T14:09:20.446Z",
+  "windowStart": "2026-12-28",
+  "windowEnd": "2027-01-11",
+  "count": 18,
   "competitions": [
-    {
-      "id": "f421eab3-3cbd-42d2-501d-08df10c0d236",
-      "title": "Romjulsluft",
-      "startDate": "2026-12-27T09:00:00",
-      "endDate": "2026-12-27T09:00:00",
-      "organizationId": "03b22f15-b28b-4165-43b2-08d87a883fce",
-      "organizationName": "Vestre Bærum Salongskytterlag",
-      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
-      "facilityId": "7f8fa48f-c71e-4386-53a1-08d931de9a9f",
-      "facilityName": "Skytterhuset Rykkinn",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 3,
-      "registrationStartDate": "2026-09-30T22:01:00",
-      "registrationEndDate": "2026-12-26T22:59:00",
-      "hasPendingChangeRequests": false,
-      "hasResult": true
-    },
-    {
-      "id": "5441d746-9c2c-446c-b512-08df5d0d48df",
-      "title": "Luft 60/40 kl. 1200",
-      "startDate": "2026-12-27T11:00:00",
-      "endDate": "2026-12-27T11:00:00",
-      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
-      "organizationName": "Bærum Pistolklubb",
-      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
-      "facilityId": "b324fe73-42ef-4393-2a7b-08d87f0dba3b",
-      "facilityName": "Kolsås Luftbane",
-      "competitionTypeName": "Åpent stevne",
-      "status": 1,
-      "applicationType": 0,
-      "registrationStartDate": null,
-      "registrationEndDate": null,
-      "hasPendingChangeRequests": false,
-      "hasResult": false
-    },
     {
       "id": "2e8e8de6-ddfa-46a6-8232-08df358e8478",
       "title": "OPK - Norgesfelt - Romjulsstevne (1) på Løvenskiold",
@@ -57,7 +21,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "cfb57801-99e6-41b0-8233-08df358e8478",
@@ -75,7 +39,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "4611b197-25b0-4cd4-7aee-08df449c1224",

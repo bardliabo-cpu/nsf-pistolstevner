@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-27T11:44:50.614Z",
+  "generatedAt": "2026-12-28T14:09:20.446Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,14 +10,14 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 403,
+  "count": 404,
   "statistics": {
     "Oslo": {
       "count": 209,
       "pages": 2
     },
     "Akershus": {
-      "count": 194,
+      "count": 195,
       "pages": 1
     },
     "apiRequests": 3
@@ -6594,6 +6594,24 @@
       "hasResult": true
     },
     {
+      "id": "b981fba8-a861-448b-c324-08de25f439cc",
+      "title": "luft inne",
+      "startDate": "2026-12-27T10:00:00",
+      "endDate": "2026-12-27T10:00:00",
+      "organizationId": "4df68d65-a287-447a-43cb-08d87a883fce",
+      "organizationName": "Eidsvoll Sportsskyttere",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "dad42a15-5036-4a6e-954f-08dbffae3ddb",
+      "facilityName": "Vidtjennet",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
+      "hasPendingChangeRequests": false,
+      "hasResult": true
+    },
+    {
       "id": "5441d746-9c2c-446c-b512-08df5d0d48df",
       "title": "Luft 60/40 kl. 1200",
       "startDate": "2026-12-27T11:00:00",
@@ -6609,7 +6627,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "2e8e8de6-ddfa-46a6-8232-08df358e8478",
@@ -6627,7 +6645,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "cfb57801-99e6-41b0-8233-08df358e8478",
@@ -6645,7 +6663,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "4611b197-25b0-4cd4-7aee-08df449c1224",
