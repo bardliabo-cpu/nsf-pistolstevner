@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-29T13:28:23.579Z",
+  "generatedAt": "2026-12-30T12:46:30.627Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,14 +10,14 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 404,
+  "count": 405,
   "statistics": {
     "Oslo": {
       "count": 209,
       "pages": 2
     },
     "Akershus": {
-      "count": 195,
+      "count": 196,
       "pages": 1
     },
     "apiRequests": 3
@@ -6771,7 +6771,7 @@
       "registrationStartDate": "2026-11-26T07:00:00",
       "registrationEndDate": "2026-12-28T11:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "0678fb11-fd6d-4852-7af2-08df449c1224",
@@ -6860,6 +6860,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-29T20:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "be30e68b-7deb-4394-c66a-08df60cc17a3",
+      "title": "BPK Nyttårsluft 3AD",
+      "startDate": "2026-12-31T10:00:00",
+      "endDate": "2026-12-31T10:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "b324fe73-42ef-4393-2a7b-08d87f0dba3b",
+      "facilityName": "Kolsås Luftbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
       "hasPendingChangeRequests": false,
       "hasResult": false
     },

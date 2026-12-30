@@ -1,7 +1,15 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-29T13:28:23.579Z",
+  "generatedAt": "2026-12-30T12:46:30.627Z",
   "baselineCreated": false,
-  "count": 0,
-  "changes": []
+  "count": 1,
+  "changes": [
+    {
+      "event": "nytt_stevne",
+      "id": "be30e68b-7deb-4394-c66a-08df60cc17a3",
+      "title": "BPK Nyttårsluft 3AD",
+      "startDate": "2026-12-31T10:00:00",
+      "organizationName": "Bærum Pistolklubb"
+    }
+  ]
 }
