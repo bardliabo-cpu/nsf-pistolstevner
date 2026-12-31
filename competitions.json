@@ -1,7 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
   "sourceApi": "https://nsfapi.azurewebsites.net/query/competitionlist",
-  "generatedAt": "2026-12-30T12:46:30.627Z",
+  "generatedAt": "2026-12-31T13:01:15.540Z",
   "filters": {
     "branch": "Pistol",
     "branchId": "0beff7e2-94f7-4284-b76e-fc3e17b29e4f",
@@ -10,14 +10,14 @@
       "Akershus": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a"
     }
   },
-  "count": 405,
+  "count": 406,
   "statistics": {
     "Oslo": {
       "count": 209,
       "pages": 2
     },
     "Akershus": {
-      "count": 196,
+      "count": 197,
       "pages": 1
     },
     "apiRequests": 3
@@ -6789,7 +6789,7 @@
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-29T20:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "e59b8a58-0436-4490-fbd0-08df1cc594a2",
@@ -6807,7 +6807,7 @@
       "registrationStartDate": "2026-11-27T11:00:00",
       "registrationEndDate": "2026-12-29T21:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "e6c6d7b8-5fbc-4add-7af3-08df449c1224",
@@ -6825,7 +6825,7 @@
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-29T20:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "13a68d18-bf08-44c0-7af4-08df449c1224",
@@ -6843,7 +6843,7 @@
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-29T20:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "7af404a8-8b67-43d1-7af5-08df449c1224",
@@ -6861,7 +6861,7 @@
       "registrationStartDate": "2026-11-22T20:00:00",
       "registrationEndDate": "2026-12-29T20:00:00",
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "be30e68b-7deb-4394-c66a-08df60cc17a3",
@@ -6879,7 +6879,7 @@
       "registrationStartDate": null,
       "registrationEndDate": null,
       "hasPendingChangeRequests": false,
-      "hasResult": false
+      "hasResult": true
     },
     {
       "id": "3913db21-5223-4471-b50e-08df5d0d48df",
@@ -6932,6 +6932,24 @@
       "applicationType": 2,
       "registrationStartDate": "2026-09-01T10:00:00",
       "registrationEndDate": "2026-12-20T11:00:00",
+      "hasPendingChangeRequests": false,
+      "hasResult": false
+    },
+    {
+      "id": "afc1c916-14e2-4dda-c66c-08df60cc17a3",
+      "title": "Luft 60/40 kl. 1200",
+      "startDate": "2027-01-02T11:00:00",
+      "endDate": "2027-01-02T11:00:00",
+      "organizationId": "336da790-89e2-4b91-43b4-08d87a883fce",
+      "organizationName": "Bærum Pistolklubb",
+      "regionOrganizationId": "f3c073e8-0b7f-4de4-c2b0-08d859126e0a",
+      "facilityId": "b324fe73-42ef-4393-2a7b-08d87f0dba3b",
+      "facilityName": "Kolsås Luftbane",
+      "competitionTypeName": "Åpent stevne",
+      "status": 1,
+      "applicationType": 0,
+      "registrationStartDate": null,
+      "registrationEndDate": null,
       "hasPendingChangeRequests": false,
       "hasResult": false
     },
