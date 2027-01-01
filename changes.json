@@ -1,15 +1,7 @@
 {
   "source": "Norges Sportsskytterforbund / SkytterAdmin",
-  "generatedAt": "2026-12-31T13:01:15.540Z",
+  "generatedAt": "2027-01-01T13:36:03.043Z",
   "baselineCreated": false,
-  "count": 1,
-  "changes": [
-    {
-      "event": "nytt_stevne",
-      "id": "afc1c916-14e2-4dda-c66c-08df60cc17a3",
-      "title": "Luft 60/40 kl. 1200",
-      "startDate": "2027-01-02T11:00:00",
-      "organizationName": "Bærum Pistolklubb"
-    }
-  ]
+  "count": 0,
+  "changes": []
 }
